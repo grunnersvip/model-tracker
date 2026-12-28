@@ -1,0 +1,399 @@
+{
+  "generated_at": "2026-12-22T05:00:38.455709+00:00",
+  "provider": "nousportal",
+  "source": "https://inference-api.nousresearch.com/v1/models",
+  "compared_against": "2026-12-21T19:48:10.167216+00:00",
+  "previous_count": 429,
+  "new_count": 429,
+  "added_count": 0,
+  "removed_count": 0,
+  "changed_count": 10,
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "amazon/ergo-1.0:batch",
+      "fields": {
+        "pricing": {
+          "before": {
+            "prompt": "0.0000005000",
+            "completion": "0.0000015000",
+            "input_cache_read": "0.0000000150"
+          },
+          "after": {
+            "prompt": "0.0000004500",
+            "completion": "0.0000013500",
+            "input_cache_read": "0.0000000150"
+          }
+        }
+      }
+    },
+    {
+      "id": "anthropic/claude-opus-5.6",
+      "fields": {
+        "top_provider": {
+          "before": {
+            "context_length": 1000000,
+            "max_completion_tokens": 128000,
+            "is_moderated": true
+          },
+          "after": {
+            "context_length": 1000000,
+            "max_completion_tokens": 128000
+          }
+        },
+        "supported_parameters": {
+          "before": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "stop",
+            "structured_outputs",
+            "tool_choice",
+            "tools",
+            "verbosity"
+          ],
+          "after": [
+            "max_completion_tokens",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "stop",
+            "structured_outputs",
+            "tool_choice",
+            "tools",
+            "verbosity"
+          ]
+        },
+        "architecture": {
+          "before": {
+            "modality": "text+image+file->text",
+            "input_modalities": [
+              "text",
+              "image",
+              "file"
+            ],
+            "output_modalities": [
+              "text"
+            ],
+            "tokenizer": "Claude",
+            "instruct_type": null
+          },
+          "after": {
+            "modality": "text+image->text",
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ],
+            "tokenizer": "Claude"
+          }
+        },
+        "pricing": {
+          "before": {
+            "prompt": "0.0000040000",
+            "completion": "0.0000200000",
+            "web_search": "0.0100000000",
+            "input_cache_read": "0.0000002000",
+            "input_cache_write": "0.0000050000",
+            "input_cache_write_1h": "0.000008"
+          },
+          "after": {
+            "prompt": "0.0000040000",
+            "completion": "0.0000200000",
+            "input_cache_read": "0.0000002000",
+            "input_cache_write": "0.0000050000"
+          }
+        }
+      }
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6",
+      "fields": {
+        "top_provider": {
+          "before": {
+            "context_length": 1000000,
+            "max_completion_tokens": 128000,
+            "is_moderated": true
+          },
+          "after": {
+            "context_length": 1000000,
+            "max_completion_tokens": 128000
+          }
+        },
+        "supported_parameters": {
+          "before": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "stop",
+            "structured_outputs",
+            "tool_choice",
+            "tools",
+            "verbosity"
+          ],
+          "after": [
+            "max_completion_tokens",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "stop",
+            "structured_outputs",
+            "tool_choice",
+            "tools",
+            "verbosity"
+          ]
+        },
+        "architecture": {
+          "before": {
+            "modality": "text+image+file->text",
+            "input_modalities": [
+              "text",
+              "image",
+              "file"
+            ],
+            "output_modalities": [
+              "text"
+            ],
+            "tokenizer": "Claude",
+            "instruct_type": null
+          },
+          "after": {
+            "modality": "text+image->text",
+            "input_modalities": [
+              "text",
+              "image"
+            ],
+            "output_modalities": [
+              "text"
+            ],
+            "tokenizer": "Claude"
+          }
+        },
+        "pricing": {
+          "before": {
+            "prompt": "0.0000020000",
+            "completion": "0.0000100000",
+            "web_search": "0.0100000000",
+            "input_cache_read": "0.0000001000",
+            "input_cache_write": "0.0000025000",
+            "input_cache_write_1h": "0.000004"
+          },
+          "after": {
+            "prompt": "0.0000020000",
+            "completion": "0.0000100000",
+            "input_cache_read": "0.0000001000",
+            "input_cache_write": "0.0000025000"
+          }
+        }
+      }
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "fields": {
+        "pricing": {
+          "before": {
+            "prompt": "0.0000000750",
+            "completion": "0.0000003000",
+            "input_cache_read": "0.0000000075",
+            "overrides": [
+              {
+                "utc_start": 1500,
+                "utc_end": 100,
+                "prompt": "0.000000075",
+                "completion": "0.0000003",
+                "input_cache_read": "0.0000000075"
+              },
+              {
+                "utc_start": 100,
+                "utc_end": 1500,
+                "prompt": "0.00000015",
+                "completion": "0.0000006",
+                "input_cache_read": "0.000000015"
+              }
+            ]
+          },
+          "after": {
+            "prompt": "0.0000001500",
+            "completion": "0.0000006000",
+            "input_cache_read": "0.0000000150",
+            "overrides": [
+              {
+                "utc_start": 1500,
+                "utc_end": 100,
+                "prompt": "0.000000075",
+                "completion": "0.0000003",
+                "input_cache_read": "0.0000000075"
+              },
+              {
+                "utc_start": 100,
+                "utc_end": 1500,
+                "prompt": "0.00000015",
+                "completion": "0.0000006",
+                "input_cache_read": "0.000000015"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "openai/gpt-oss-120b",
+      "fields": {
+        "pricing": {
+          "before": {
+            "prompt": "0.0000000370",
+            "completion": "0.0000001700",
+            "input_cache_read": "0.0000000185"
+          },
+          "after": {
+            "prompt": "0.0000000900",
+            "completion": "0.0000003600"
+          }
+        }
+      }
+    },
+    {
+      "id": "qwen/qwen3.5-9b",
+      "fields": {
+        "pricing": {
+          "before": {
+            "prompt": "0.0000000810",
+            "completion": "0.0000001190",
+            "input_cache_read": "0.0000000730"
+          },
+          "after": {
+            "prompt": "0.0000000850",
+            "completion": "0.0000001250",
+            "input_cache_read": "0.0000000765"
+          }
+        }
+      }
+    },
+    {
+      "id": "tencent/hy4-flash",
+      "fields": {
+        "top_provider": {
+          "before": {
+            "context_length": 524288,
+            "max_completion_tokens": 471859,
+            "is_moderated": false
+          },
+          "after": {
+            "context_length": 262144,
+            "max_completion_tokens": 32768,
+            "is_moderated": false
+          }
+        }
+      }
+    },
+    {
+      "id": "~anthropic/claude-opus-latest",
+      "fields": {
+        "top_provider": {
+          "before": {
+            "context_length": 1000000,
+            "max_completion_tokens": 128000,
+            "is_moderated": true
+          },
+          "after": {
+            "context_length": 1000000,
+            "max_completion_tokens": 128000,
+            "is_moderated": false
+          }
+        }
+      }
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest",
+      "fields": {
+        "pricing": {
+          "before": {
+            "prompt": "0.0000000340",
+            "completion": "0.0000006000",
+            "input_cache_read": "0.0000000165"
+          },
+          "after": {
+            "prompt": "0.0000000340",
+            "completion": "0.0000004600",
+            "input_cache_read": "0.0000000090"
+          }
+        }
+      }
+    },
+    {
+      "id": "~z-ai/glm-flash-latest",
+      "fields": {
+        "supported_parameters": {
+          "before": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logit_bias",
+            "logprobs",
+            "max_tokens",
+            "min_p",
+            "parallel_tool_calls",
+            "presence_penalty",
+            "reasoning",
+            "reasoning_effort",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ],
+          "after": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logit_bias",
+            "logprobs",
+            "max_completion_tokens",
+            "max_tokens",
+            "min_p",
+            "parallel_tool_calls",
+            "presence_penalty",
+            "reasoning",
+            "reasoning_effort",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        "pricing": {
+          "before": {
+            "prompt": "0.0000000420",
+            "completion": "0.0000001840",
+            "input_cache_read": "0.0000000410"
+          },
+          "after": {
+            "prompt": "0.0000001100",
+            "completion": "0.0000006000",
+            "input_cache_read": "0.0000000200"
+          }
+        }
+      }
+    }
+  ]
+}

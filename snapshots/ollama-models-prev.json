@@ -1,0 +1,124 @@
+{
+  "generated_at": "2026-12-21T19:48:09.300918+00:00",
+  "provider": "ollama",
+  "source": "https://ollama.com/v1/models",
+  "count": 29,
+  "models": [
+    {
+      "id": "glm-5.3-flash",
+      "created": 1787752800
+    },
+    {
+      "id": "deepseek-v4.1-flash:1214",
+      "created": 1797260400
+    },
+    {
+      "id": "clef-2:35b-a3b",
+      "created": 1797008400
+    },
+    {
+      "id": "mimo-v2.6-pro",
+      "created": 1790092800
+    },
+    {
+      "id": "ergo",
+      "created": 1796144400
+    },
+    {
+      "id": "hy4",
+      "created": 1795129200
+    },
+    {
+      "id": "mistral-large-4",
+      "created": 1791291600
+    },
+    {
+      "id": "nemotron-3-super",
+      "created": 1773187200
+    },
+    {
+      "id": "beam",
+      "created": 1792155600
+    },
+    {
+      "id": "muse-spark-open",
+      "created": 1792054800
+    },
+    {
+      "id": "gemma4:31b",
+      "created": 1775149200
+    },
+    {
+      "id": "glm-5.4",
+      "created": 1796140800
+    },
+    {
+      "id": "deepseek-v4.1-flash:1017",
+      "created": 1792231200
+    },
+    {
+      "id": "gpt-oss:20b",
+      "created": 1754352000
+    },
+    {
+      "id": "glm-5.2",
+      "created": 1781622000
+    },
+    {
+      "id": "kimi-k3",
+      "created": 1785164400
+    },
+    {
+      "id": "minimax-m3",
+      "created": 1780272000
+    },
+    {
+      "id": "nemotron-3-ultra",
+      "created": 1780531200
+    },
+    {
+      "id": "clef:27b",
+      "created": 1791129600
+    },
+    {
+      "id": "kimi-k2.7-code",
+      "created": 1781222400
+    },
+    {
+      "id": "deepseek-v4-pro:0813",
+      "created": 1786633200
+    },
+    {
+      "id": "glm-5.3",
+      "created": 1787929200
+    },
+    {
+      "id": "inkling-2-small",
+      "created": 1794502800
+    },
+    {
+      "id": "deepseek-v4.1-flash",
+      "created": 1789009200
+    },
+    {
+      "id": "gpt-oss:120b",
+      "created": 1754352000
+    },
+    {
+      "id": "mimo-v2.6-flash",
+      "created": 1790092800
+    },
+    {
+      "id": "kimi-k2.6",
+      "created": 1776643200
+    },
+    {
+      "id": "kimi-k3.1-pro",
+      "created": 1793808000
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "created": 1792425600
+    }
+  ]
+}

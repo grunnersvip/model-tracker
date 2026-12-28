@@ -1,0 +1,450 @@
+{
+  "generated_at": "2026-12-22T05:00:38.033550+00:00",
+  "provider": "openrouter",
+  "source": "https://openrouter.ai/api/v1/models",
+  "compared_against": "2026-12-21T19:48:09.627032+00:00",
+  "previous_count": 487,
+  "new_count": 488,
+  "added_count": 1,
+  "removed_count": 0,
+  "changed_count": 13,
+  "added": [
+    {
+      "id": "openai/gpt-6.2-cyber",
+      "name": "OpenAI: GPT-6.2 Cyber",
+      "created": 1797888342,
+      "context_length": 1050000,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "GPT",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.00004",
+        "completion": "0.0002",
+        "input_cache_read": "0.000002",
+        "input_cache_write": "0.00005",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.00008",
+            "completion": "0.0003",
+            "input_cache_read": "0.000004",
+            "input_cache_write": "0.0001"
+          }
+        ]
+      },
+      "top_provider": {
+        "context_length": 1050000,
+        "max_completion_tokens": 128000,
+        "is_moderated": true
+      },
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "seed",
+        "structured_outputs"
+      ]
+    }
+  ],
+  "removed": [],
+  "changed": [
+    {
+      "id": "amazon/ergo-1.0:batch",
+      "fields": {
+        "pricing": {
+          "before": {
+            "prompt": "0.0000005",
+            "completion": "0.0000015",
+            "input_cache_read": "0.000000015"
+          },
+          "after": {
+            "prompt": "0.00000045",
+            "completion": "0.00000135",
+            "input_cache_read": "0.000000015"
+          }
+        }
+      }
+    },
+    {
+      "id": "anthropic/claude-opus-5.6",
+      "fields": {
+        "supported_parameters": {
+          "before": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "stop",
+            "structured_outputs",
+            "tool_choice",
+            "tools",
+            "verbosity"
+          ],
+          "after": [
+            "include_reasoning",
+            "max_completion_tokens",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "stop",
+            "structured_outputs",
+            "tool_choice",
+            "tools",
+            "verbosity"
+          ]
+        }
+      }
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6",
+      "fields": {
+        "supported_parameters": {
+          "before": [
+            "include_reasoning",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "stop",
+            "structured_outputs",
+            "tool_choice",
+            "tools",
+            "verbosity"
+          ],
+          "after": [
+            "include_reasoning",
+            "max_completion_tokens",
+            "max_tokens",
+            "reasoning",
+            "reasoning_effort",
+            "response_format",
+            "stop",
+            "structured_outputs",
+            "tool_choice",
+            "tools",
+            "verbosity"
+          ]
+        }
+      }
+    },
+    {
+      "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+      "fields": {
+        "pricing": {
+          "before": {
+            "prompt": "0.0000002",
+            "completion": "0.0000009"
+          },
+          "after": {
+            "prompt": "0.0000001",
+            "completion": "0.00000045"
+          }
+        }
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro",
+      "fields": {
+        "pricing": {
+          "before": {
+            "prompt": "0.00000080627",
+            "completion": "0.0000015652",
+            "input_cache_read": "0.0000002"
+          },
+          "after": {
+            "prompt": "0.000000888188",
+            "completion": "0.0000015082",
+            "input_cache_read": "0.0000002"
+          }
+        }
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "fields": {
+        "pricing": {
+          "before": {
+            "prompt": "0.000000034",
+            "completion": "0.0000006",
+            "input_cache_read": "0.0000000165"
+          },
+          "after": {
+            "prompt": "0.000000034",
+            "completion": "0.00000046",
+            "input_cache_read": "0.000000009"
+          }
+        }
+      }
+    },
+    {
+      "id": "google/gemma-3-4b-it",
+      "fields": {
+        "top_provider": {
+          "before": {
+            "context_length": 131072,
+            "max_completion_tokens": 16384,
+            "is_moderated": false
+          },
+          "after": {
+            "context_length": 131072,
+            "max_completion_tokens": 117964,
+            "is_moderated": false
+          }
+        },
+        "pricing": {
+          "before": {
+            "prompt": "0.00000005",
+            "completion": "0.0000001"
+          },
+          "after": {
+            "prompt": "0.00000004",
+            "completion": "0.00000005",
+            "input_cache_read": "0.00000002"
+          }
+        }
+      }
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "fields": {
+        "pricing": {
+          "before": {
+            "prompt": "0.000000075",
+            "completion": "0.0000003",
+            "input_cache_read": "0.0000000075",
+            "overrides": [
+              {
+                "utc_start": 1500,
+                "utc_end": 100,
+                "prompt": "0.000000075",
+                "completion": "0.0000003",
+                "input_cache_read": "0.0000000075"
+              },
+              {
+                "utc_start": 100,
+                "utc_end": 1500,
+                "prompt": "0.00000015",
+                "completion": "0.0000006",
+                "input_cache_read": "0.000000015"
+              }
+            ]
+          },
+          "after": {
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "input_cache_read": "0.000000015",
+            "overrides": [
+              {
+                "utc_start": 1500,
+                "utc_end": 100,
+                "prompt": "0.000000075",
+                "completion": "0.0000003",
+                "input_cache_read": "0.0000000075"
+              },
+              {
+                "utc_start": 100,
+                "utc_end": 1500,
+                "prompt": "0.00000015",
+                "completion": "0.0000006",
+                "input_cache_read": "0.000000015"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "openai/gpt-oss-120b",
+      "fields": {
+        "pricing": {
+          "before": {
+            "prompt": "0.000000037",
+            "completion": "0.00000017",
+            "input_cache_read": "0.0000000185"
+          },
+          "after": {
+            "prompt": "0.00000009",
+            "completion": "0.00000036"
+          }
+        }
+      }
+    },
+    {
+      "id": "qwen/qwen3.5-9b",
+      "fields": {
+        "pricing": {
+          "before": {
+            "prompt": "0.000000081",
+            "completion": "0.000000119",
+            "input_cache_read": "0.000000073"
+          },
+          "after": {
+            "prompt": "0.000000085",
+            "completion": "0.000000125",
+            "input_cache_read": "0.0000000765"
+          }
+        }
+      }
+    },
+    {
+      "id": "z-ai/glm-5.3-flash",
+      "fields": {
+        "supported_parameters": {
+          "before": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logit_bias",
+            "logprobs",
+            "max_tokens",
+            "min_p",
+            "parallel_tool_calls",
+            "presence_penalty",
+            "reasoning",
+            "reasoning_effort",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ],
+          "after": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logit_bias",
+            "logprobs",
+            "max_completion_tokens",
+            "max_tokens",
+            "min_p",
+            "parallel_tool_calls",
+            "presence_penalty",
+            "reasoning",
+            "reasoning_effort",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        "pricing": {
+          "before": {
+            "prompt": "0.000000042",
+            "completion": "0.000000184",
+            "input_cache_read": "0.000000041"
+          },
+          "after": {
+            "prompt": "0.00000011",
+            "completion": "0.0000006",
+            "input_cache_read": "0.00000002"
+          }
+        }
+      }
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest",
+      "fields": {
+        "pricing": {
+          "before": {
+            "prompt": "0.000000034",
+            "completion": "0.0000006",
+            "input_cache_read": "0.0000000165"
+          },
+          "after": {
+            "prompt": "0.000000034",
+            "completion": "0.00000046",
+            "input_cache_read": "0.000000009"
+          }
+        }
+      }
+    },
+    {
+      "id": "~z-ai/glm-flash-latest",
+      "fields": {
+        "supported_parameters": {
+          "before": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logit_bias",
+            "logprobs",
+            "max_tokens",
+            "min_p",
+            "parallel_tool_calls",
+            "presence_penalty",
+            "reasoning",
+            "reasoning_effort",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ],
+          "after": [
+            "frequency_penalty",
+            "include_reasoning",
+            "logit_bias",
+            "logprobs",
+            "max_completion_tokens",
+            "max_tokens",
+            "min_p",
+            "parallel_tool_calls",
+            "presence_penalty",
+            "reasoning",
+            "reasoning_effort",
+            "repetition_penalty",
+            "response_format",
+            "seed",
+            "stop",
+            "structured_outputs",
+            "temperature",
+            "tool_choice",
+            "tools",
+            "top_k",
+            "top_logprobs",
+            "top_p"
+          ]
+        },
+        "pricing": {
+          "before": {
+            "prompt": "0.000000042",
+            "completion": "0.000000184",
+            "input_cache_read": "0.000000041"
+          },
+          "after": {
+            "prompt": "0.00000011",
+            "completion": "0.0000006",
+            "input_cache_read": "0.00000002"
+          }
+        }
+      }
+    }
+  ]
+}
